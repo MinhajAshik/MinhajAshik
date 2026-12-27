@@ -9,7 +9,7 @@
 ### Autism assessment from movement and gaze
 Therapy sessions with 61 children, recorded as skeleton, head-movement and gaze data. We predict autism level and ADOS scores, the clinical scale used in diagnosis.
 
-My part: comparing joint with non-joint body-location features, the gaze focal-point experiment, the literature review and several sections of the paper.
+My part: I compared features from connected body joints with features from joints that are not connected, and the unconnected pairs turned out to matter too much to ignore. I also ran the gaze focal-point experiment, reviewed the literature and wrote several sections of the paper.
 
 ### Stroke rehabilitation from 3D pose
 Can a reaching exercise be recognized from a depth camera when the patient is new to the system? I test every method on held-out patients and compare it with simple baselines.
