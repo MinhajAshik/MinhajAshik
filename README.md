@@ -1,17 +1,32 @@
 # Minhajul Islam
 
-I work on machine learning for healthcare: turning body movement and gaze data into reliable clinical measurements.
+**Machine learning for healthcare.** I study how body movement, gaze and 3D pose data can become clinical measurements that stay reliable for new patients.
+
+`human activity recognition` · `rehabilitation` · `autism assessment` · `multimodal learning` · `interpretable clinical ML`
 
 ## Research
 
-- **Autism assessment.** Co-author of a 2025 IEEE TNSRE paper that predicts autism level and ADOS scores from skeleton, head-movement and gaze data. [Paper](https://doi.org/10.1109/TNSRE.2025.3546519)
-- **Stroke rehabilitation.** Building an interpretable method that recognizes reaching exercises from 3D pose, tested on unseen patients. Manuscript in preparation. The code is private for now.
+### Autism assessment from movement and gaze
+Therapy sessions with 61 children, recorded as skeleton, head-movement and gaze data. We predict autism level and ADOS scores, the clinical scale used in diagnosis.
+
+My part: comparing joint with non-joint body-location features, the gaze focal-point experiment, the literature review and several sections of the paper.
+
+### Stroke rehabilitation from 3D pose
+Can a reaching exercise be recognized from a depth camera when the patient is new to the system? I test every method on held-out patients and compare it with simple baselines.
+
+*Manuscript in preparation. The code is private for now.*
+
+## Publications
+
+1. **Automated Autism Assessment with Multimodal Data and Ensemble Learning: A Scalable and Consistent Robot-Enhanced Therapy Framework.** I. Hassan, N. Nahid, **M. Islam**, S. Hossain, B. Schuller, M. A. R. Ahad. *IEEE Transactions on Neural Systems and Rehabilitation Engineering*, 33, 1191–1201, 2025. [DOI](https://doi.org/10.1109/TNSRE.2025.3546519)
+2. **Sensor-based Severity Estimation of Autism Spectrum Disorder to Aid Robot-enhanced Therapy.** I. Hassan, **M. Islam**, N. Nahid, S. Hossain, M. A. R. Ahad. *Annual Conference of Biomedical Fuzzy Systems Association*, 2022. [DOI](https://doi.org/10.24466/pacbfsa.35.0_D-4)
+3. **A Proposed Technique for Simultaneously Detecting DDoS and SQL Injection Attacks.** I. Hashem, **M. Islam**, S. M. Haque, Z. I. Jabed, N. Sakib. *International Journal of Computer Applications*, 183(11), 50–57, 2021. [DOI](https://doi.org/10.5120/ijca2021921428)
 
 ## Tools
 
-- **Machine learning:** Python, PyTorch, TensorFlow, scikit-learn, NumPy, pandas
-- **Engineering:** C#, .NET, PostgreSQL, SQL Server, Docker, Kafka, Redis, AWS S3
+- **Research:** Python, PyTorch, TensorFlow, scikit-learn, NumPy, pandas
+- **Engineering:** C#, .NET, PostgreSQL, Docker, Kafka, Redis, AWS S3. Almost five years of production software, which I use to make research code dependable.
 
-## Links
+## Find me
 
 [Google Scholar](https://scholar.google.com/citations?user=qoPEr4EAAAAJ) · [ORCID](https://orcid.org/0009-0005-6313-8706) · [LinkedIn](https://www.linkedin.com/in/minhajul-islam-ashik-9359191aa/)
