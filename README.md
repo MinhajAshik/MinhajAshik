@@ -2,12 +2,14 @@
 
 **Machine learning for healthcare.** I study how body movement, gaze and 3D pose data can become clinical measurements that stay reliable for new patients.
 
-`human activity recognition` · `rehabilitation` · `autism assessment` · `multimodal learning` · `interpretable clinical ML`
+**[See my research website](https://minhajashik.github.io)**
+
+`human activity recognition` · `rehabilitation` · `autism assessment` · `multimodal learning` · `interpretable clinical ML` · `LLMs in healthcare`
 
 ## Research
 
 ### Autism assessment from movement and gaze
-Therapy sessions with 61 children, recorded as skeleton, head-movement and gaze data. We predict autism level and ADOS scores, the clinical scale used in diagnosis.
+*2022 to 2025, with Prof. Md Atiqur Rahman Ahad's group.* Therapy sessions with 61 children, recorded as skeleton, head-movement and gaze data. We predict autism level and ADOS scores, the clinical scale used in diagnosis.
 
 My part: I compared features from connected body joints with features from joints that are not connected, and the unconnected pairs turned out to matter too much to ignore. I also ran the gaze focal-point experiment, reviewed the literature and wrote several sections of the paper.
 
@@ -15,6 +17,9 @@ My part: I compared features from connected body joints with features from joint
 Can a reaching exercise be recognized from a depth camera when the patient is new to the system? I test every method on held-out patients and compare it with simple baselines.
 
 *Manuscript in preparation. The code is private for now.*
+
+### Next: AI bots in medicine
+I want to explore what large language models can do in medicine. Can they help find disease earlier without giving a false diagnosis? Can talking to one help prevent depression and loneliness, or might it do harm instead?
 
 ## Publications
 
@@ -29,4 +34,4 @@ Can a reaching exercise be recognized from a depth camera when the patient is ne
 
 ## Find me
 
-[Google Scholar](https://scholar.google.com/citations?user=qoPEr4EAAAAJ) · [ORCID](https://orcid.org/0009-0005-6313-8706) · [LinkedIn](https://www.linkedin.com/in/minhajul-islam-ashik-9359191aa/)
+[Research website](https://minhajashik.github.io) · [Software portfolio](https://minhajulislam-portfolio.netlify.app) · [Google Scholar](https://scholar.google.com/citations?user=qoPEr4EAAAAJ) · [ORCID](https://orcid.org/0009-0005-6313-8706) · [LinkedIn](https://www.linkedin.com/in/minhajul-islam-ashik-9359191aa/)
