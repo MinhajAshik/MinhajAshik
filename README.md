@@ -1,10 +1,15 @@
 # Minhajul Islam
 
-**Machine learning for healthcare.** I study how body movement, gaze and 3D pose data can become clinical measurements that stay reliable for new patients.
+**Machine learning for healthcare.** I use machine learning to measure how people move and where they look, so that it can help in healthcare. My published research estimates autism severity during robot-enhanced therapy. My current study recognizes reaching exercises after stroke.
 
 **[See my research website](https://minhajashik.github.io)**
 
-`human activity recognition` · `rehabilitation` · `autism assessment` · `multimodal learning` · `interpretable clinical ML` · `LLMs in healthcare`
+## Research interests
+
+1. **Autism assessment.** Estimating severity from body movement, head movement and gaze.
+2. **Stroke rehabilitation.** Recognizing from 3D pose which exercise a patient attempted.
+3. **Testing clinical models.** Checking them on patients they have not seen, and counting the cases they skip.
+4. **Large language models (LLMs) in healthcare.** Exploring whether AI bots can help find disease earlier and ease depression and loneliness, without giving a false diagnosis or doing harm.
 
 ## Research
 
@@ -17,9 +22,6 @@ My part: I compared features from connected body joints with features from joint
 Can a reaching exercise be recognized from a depth camera when the patient is new to the system? I test every method on held-out patients and compare it with simple baselines.
 
 *Manuscript in preparation. The code is private for now.*
-
-### Next: AI bots in medicine
-I want to explore what large language models can do in medicine. Can they help find disease earlier without giving a false diagnosis? Can talking to one help prevent depression and loneliness, or might it do harm instead?
 
 ## Publications
 
